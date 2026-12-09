@@ -40,7 +40,7 @@ A websérie foi um sucesso estrondoso na internet não só no Brasil, mas també
 > Entrada USB: Originalmente concebida como uma eficiente porta de comunicação para periféricos (como mouse e impressora), foi a porta escolhida para as malditas câmeras digitais para descarregar suas fotos!!! A enxurrada incontrolável de fotos feitas com este aparelho tornou a Entrada USB um dos maiores pesadelos do HD.
 > 
 > Temporário: Um grande quebra galho. Trabalha junto com o HD. Sabe-se que ele auxilia o armazenamento e que é um cara muito prático e agiliza uma série de processos. Sua procedência é duvidosa e o que ele faz com os arquivos ninguém sabe...
-
+>
 > Arquivo: Eles são sem dúvida o que mais se encontra em um computador. Qualquer programa é feito deles, funciona com eles e para eles. Embora sejam a escência pelo qual existem os computadores, eles são frágeis e podem se corromper facilmente. Onde eles ficam? Na grande república do HD!
 > 
 > Assistente do Word: A função dele parece ser ajudar, embora raramente isso aconteça. Se acha super "fofo" e adora aparecer quando não é chamado.

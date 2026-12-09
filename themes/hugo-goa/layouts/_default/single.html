@@ -2,7 +2,7 @@
 
 {{ partial "content.html" . }}
 
-{{ if ne .Params.showcomments false }}
+{{ if and (ne .Params.showcomments false) site.Config.Services.Disqus.Shortname }}
 
 {{ template "_internal/disqus.html" . }}
 

@@ -12,7 +12,7 @@ description: "A última pergunta foi feita pela primeira vez, meio que de brinca
 ---
 
 > The Last Question (pt-br: A Última Pergunta) é um conto de ficção científica de Isaac Asimov. Sua primeira publicação foi na edição de novembro de 1956 da revista Science Fiction Quarterly e, a partir de então, teve diversas aparições em compilações, como Nove Amanhãs (1959), O Melhor de Isaac Asimov (1973) e Sonhos de Robô, assim como na retrospectiva Opus 100 (1969). É uma parte desconexa de uma série de contos sobre o computador ficcional chamado Multivac.
-
+>
 > A Última Pergunta é um dos mais aclamados contos do popular autor de ficção científica Isaac Asimov. Foi escolhido por ele próprio como o mais ambicioso e o preferido de sua autoria. 
 
 <div style="text-align: right;"><span ><a href="https://pt.wikipedia.org/wiki/The_Last_Question" target="_blank">Wikipedia</a></span></div>

@@ -1,6 +1,9 @@
 #!/bin/bash -exu
 BASE_DIR="$(mktemp -d)"
-/opt/hugo_0.30.1/hugo 
+# Requires Hugo >= 0.123.7 (set HUGO=/path/to/hugo to use a specific binary).
+HUGO="${HUGO:-hugo}"
+"${HUGO}" version
+"${HUGO}" --cleanDestinationDir
 mv "public/" "${BASE_DIR}/"
 cp CNAME "${BASE_DIR}/"
 git checkout master

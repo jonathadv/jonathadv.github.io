@@ -1,5 +1,6 @@
 <!DOCTYPE html>
-<html lang="{{ .Site.LanguageCode }}">
+{{ $lang := "" }}{{ if ge hugo.Version "0.158.0" }}{{ $lang = site.Language.Locale }}{{ else }}{{ $lang = site.LanguageCode }}{{ end -}}
+<html lang="{{ $lang }}">
 <head>
 
 <meta charset="utf-8">
@@ -14,11 +15,11 @@
 
 <title>{{ .Site.Title }}</title>
 
-{{ .Hugo.Generator }}
+{{ hugo.Generator }}
 
-{{ if .RSSLink }}
-  <link href="{{ . }}" rel="alternate" type="application/rss+xml" title="{{ .Site.Title }}" />
-  <link href="{{ . }}" rel="feed" type="application/rss+xml" title="{{ .Site.Title }}" />
+{{ with .OutputFormats.Get "rss" }}
+  <link href="{{ .Permalink }}" rel="alternate" type="application/rss+xml" title="{{ site.Title }}" />
+  <link href="{{ .Permalink }}" rel="feed" type="application/rss+xml" title="{{ site.Title }}" />
 {{ end }}
 
 {{ if .Site.Params.extra.highlightjs }}
@@ -32,18 +33,24 @@
 <link rel="stylesheet" href="/custom/css/styles.css">
 
 {{ $defaultDescription := "Software Engineer"}}
-{{ $defaultLogo := (print .Site.BaseURL .Site.Params.defaultLogo) }}
+{{ $ogTitle := "Jonatha Daguerre Vasconcelos" }}
+{{ $ogDescription := $defaultDescription }}
+{{ if .File }}
+  {{ with .Title }}{{ $ogTitle = . }}{{ end }}
+  {{ with .Description }}{{ $ogDescription = . }}{{ end }}
+{{ end }}
+{{ $defaultLogo := .Site.Params.defaultLogo | absURL }}
 <meta property="og:site_name" content="Jonatha Daguerre Vasconcelos">
 <meta property="og:type" content="website">
-<meta property="og:title" content="{{ if .Params.title }}{{ .Params.title }}{{else }}Jonatha Daguerre Vasconcelos{{ end }}">
+<meta property="og:title" content="{{ $ogTitle }}">
 <meta property="og:url" content="{{ .Permalink }}">
-<meta property="og:description" content="{{ if .Params.description }}{{ .Params.description }}{{else }}{{$defaultDescription}}{{ end }}">
-<meta property="og:image" content="{{ if .Params.banner }}{{ (print .Site.BaseURL  .Site.Params.bannerdir .Params.banner ) }}{{ else }}{{ $defaultLogo }}{{ end }}">
+<meta property="og:description" content="{{ $ogDescription }}">
+<meta property="og:image" content="{{ if .Params.banner }}{{ print .Site.Params.bannerdir .Params.banner | absURL }}{{ else }}{{ $defaultLogo }}{{ end }}">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="{{ if .Params.title }}{{ .Params.title }}{{else }}Jonatha Daguerre Vasconcelos{{ end }}">
-<meta name="twitter:description" content="{{ if .Params.description }}{{ .Params.description }}{{else }}{{$defaultDescription}}{{ end }}">
+<meta name="twitter:title" content="{{ $ogTitle }}">
+<meta name="twitter:description" content="{{ $ogDescription }}">
 <meta name="twitter:url" content="{{ .Permalink }}">
-<meta name="twitter:image:src" content="{{ if .Params.banner }}{{ (print .Site.BaseURL  .Site.Params.bannerdir .Params.banner ) }}{{ else }}{{ $defaultLogo }}{{ end }}">
+<meta name="twitter:image:src" content="{{ if .Params.banner }}{{ print .Site.Params.bannerdir .Params.banner | absURL }}{{ else }}{{ $defaultLogo }}{{ end }}">
 <script type="application/ld+json">
         {
             "@context": "http://schema.org",
@@ -72,5 +79,5 @@
 <meta name="theme-color" content="#ffffff"-->
 
 </head>
-<body lang="{{ .Site.LanguageCode }}">
+<body lang="{{ $lang }}">
 <div class="container">

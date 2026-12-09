@@ -3,7 +3,7 @@ title: "Ubunchu: A Manga about Ubuntu"
 date: 2016-04-17T20:12:21-02:00
 draft: false 
 comments: false 
-slug: "" 
+slug: "ubunchu.en" # keep the URL Hugo 0.30 generated: /blog/ubunchu.en/
 tags: ["education", "comics", "os", "linux", "gnu"]
 categories: []
 showpagemeta: true

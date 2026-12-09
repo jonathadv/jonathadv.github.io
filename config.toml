@@ -3,11 +3,12 @@
 baseurl = "https://jonatha.daguerre.com.br" 
 builddrafts = false
 canonifyurls = false
-languageCode = "en-US"
+languageCode = "en-US" # used by Hugo < 0.158
+locale = "en-US"       # used by Hugo >= 0.158
 
-contentdir = "content"
-layoutdir = "layouts"
-publishdir = "public"
+contentDir = "content"
+layoutDir = "layouts"
+publishDir = "public"
 
 author = "Jonatha Daguerre Vasconcelos"
 title = "Jonatha Daguerre Vasconcelos"
@@ -15,9 +16,19 @@ title = "Jonatha Daguerre Vasconcelos"
 theme = "hugo-goa"
 
 ## Hugo Built-in Features
-#disqusShortname = "https-shenoybr-github-io-hugo-goa-demo" # Comment out to disable Disqus.
-googleAnalytics = "G-4JW7GFGNDH"
 enableRobotsTXT = true
+
+# Fail fast with a clear message if someone builds with an older Hugo.
+[module]
+  [module.hugoVersion]
+    min = "0.123.7"
+
+[services]
+  [services.googleAnalytics]
+    id = "G-4JW7GFGNDH"
+  # Uncomment to enable Disqus comments.
+  # [services.disqus]
+  #   shortname = "https-shenoybr-github-io-hugo-goa-demo"
 
 ## Site Settings
 [params]
@@ -29,11 +40,21 @@ dateformat = "2/01/2006"
 bannerdir = "/custom/images/banner/"
 defaultLogo = "/custom/images/jdv-02.png"
 
+## Markdown rendering
+# Blackfriday was removed in Hugo 0.100. Goldmark is configured to behave like
+# the old Blackfriday setup: raw HTML allowed, Blackfriday-style heading IDs,
+# and no server-side syntax highlighting of code fences.
 [markup]
-defaultMarkdownHandler = "blackfriday"
+defaultMarkdownHandler = "goldmark"
 
 [markup.goldmark.renderer]
-unsafe= true
+unsafe = true
+
+[markup.goldmark.parser]
+autoHeadingIDType = "blackfriday"
+
+[markup.highlight]
+codeFences = false
 
 ## Site Meta Settings
 [params.meta]

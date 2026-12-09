@@ -2,7 +2,7 @@
 
   {{ if ne .Params.showprevnext false}}
 
-  {{ if not .IsNode }}
+  {{ if .IsPage }}
   {{ with .PrevInSection }}
   <span><a class="menu-item" href="{{ .Permalink }}">&lt; prev | </a></span>
   {{ end }}
