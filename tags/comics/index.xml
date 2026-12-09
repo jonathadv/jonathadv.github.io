@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Comics on Jonatha Daguerre Vasconcelos</title>
@@ -7,45 +7,27 @@
     <generator>Hugo -- gohugo.io</generator>
     <language>en-US</language>
     <lastBuildDate>Sun, 21 Jun 2020 21:19:00 -0300</lastBuildDate>
-    
-	<atom:link href="https://jonatha.daguerre.com.br/tags/comics/index.xml" rel="self" type="application/rss+xml" />
-    
-    
+    <atom:link href="https://jonatha.daguerre.com.br/tags/comics/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>How HTTPS Works</title>
       <link>https://jonatha.daguerre.com.br/blog/how-https-works-en/</link>
       <pubDate>Sun, 21 Jun 2020 21:19:00 -0300</pubDate>
-      
       <guid>https://jonatha.daguerre.com.br/blog/how-https-works-en/</guid>
-      <description>Another great comics project from DNSimple:
- Have you ever wondered why a green lock icon appears on your browser URL bar? And why is it important? We did too, and this comic is for you!
-Follow the adventures of Certificat, Browserbird, and Compugter as they explain why HTTPS is crucial for the future of the web and how it all works together.
-Don&amp;rsquo;t let the bad crabs get you (you&amp;rsquo;ll know what we mean in the comic).</description>
+      <description>Another great comics project from DNSimple:&#xA;Have you ever wondered why a green lock icon appears on your browser URL bar? And why is it important? We did too, and this comic is for you!&#xA;Follow the adventures of Certificat, Browserbird, and Compugter as they explain why HTTPS is crucial for the future of the web and how it all works together.&#xA;Don&amp;rsquo;t let the bad crabs get you (you&amp;rsquo;ll know what we mean in the comic).</description>
     </item>
-    
     <item>
       <title>How DNS Works</title>
       <link>https://jonatha.daguerre.com.br/blog/how-dns-works-en/</link>
       <pubDate>Sat, 20 Jun 2020 21:20:00 -0300</pubDate>
-      
       <guid>https://jonatha.daguerre.com.br/blog/how-dns-works-en/</guid>
-      <description>A fun and colorful explanation of how DNS works, by DNSimple.
- Oficial web site: https://howdns.works</description>
+      <description>A fun and colorful explanation of how DNS works, by DNSimple.&#xA;Oficial web site: https://howdns.works</description>
     </item>
-    
     <item>
       <title>Ubunchu: A Manga about Ubuntu</title>
       <link>https://jonatha.daguerre.com.br/blog/ubunchu.en/</link>
       <pubDate>Sun, 17 Apr 2016 20:12:21 -0200</pubDate>
-      
       <guid>https://jonatha.daguerre.com.br/blog/ubunchu.en/</guid>
-      <description>For those who like to learn having fun, there is a great tip:
- &amp;ldquo;Ubunchu!&amp;rdquo; is a Japanese manga series by Hiroshi Seo featuring Ubuntu Linux. Three school students in a system-admin club are getting into Ubuntu!
- Offical site: https://seotch.wordpress.com/ubunchu/
-Translations available at: http://divajutta.com/doctormo/ubunchu/c1.html
-Currently there are 8 episodes released and 7 with english translation.
-Enjoy!</description>
+      <description>For those who like to learn having fun, there is a great tip:&#xA;&amp;ldquo;Ubunchu!&amp;rdquo; is a Japanese manga series by Hiroshi Seo featuring Ubuntu Linux. Three school students in a system-admin club are getting into Ubuntu!&#xA;Offical site: https://seotch.wordpress.com/ubunchu/&#xA;Translations available at: http://divajutta.com/doctormo/ubunchu/c1.html&#xA;Currently there are 8 episodes released and 7 with english translation.&#xA;Enjoy!</description>
     </item>
-    
   </channel>
 </rss>
