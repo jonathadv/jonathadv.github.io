@@ -12,7 +12,7 @@ banner: "how_https_works.jpg"
 description: "Have you ever wondered why a green lock icon appears on your browser URL bar? And why is it important? We did too, and this comic is for you!"
 ---
 
-Another great comics project from DNSimple:
+Another great comic from DNSimple:
 
 > Have you ever wondered why a green lock icon appears on your browser URL bar? And why is it important? We did too, and this comic is for you!
 >
@@ -20,5 +20,5 @@ Another great comics project from DNSimple:
 >
 > Don't let the bad crabs get you (you'll know what we mean in the comic). Get to know HTTPS and why it is essential to your privacy.
 
-Oficial web site: https://howhttps.works/
+Official website: https://howhttps.works/
 

@@ -14,7 +14,7 @@ showprevnext = false
 [Português](/projetos) | English
 
 # Some projects 
-Here you can find some of my projects. For more code related projects please take a look at my [github](https://github.com/jonathadv).
+Here you can find some of my projects. For more code-related projects, please take a look at my [GitHub](https://github.com/jonathadv).
 
 ### Web Pages
 - [My Name](https://jonatha.daguerre.com.br/my-name/)

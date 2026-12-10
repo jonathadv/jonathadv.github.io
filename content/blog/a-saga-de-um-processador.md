@@ -9,21 +9,21 @@ categories: []
 showpagemeta: true
 showcomments: true
 banner: "iosprocessador.jpg"
-description: "O IO's - A Saga de um Processador, foi uma websérie animada criada pelo Guto Garcia, e produzida pela Primo Comunicação entre 2002 e 2005, com o total de 5 episódios."
+description: "O IO's - A Saga de um Processador foi uma websérie animada criada pelo Guto Garcia, e produzida pela Primo Comunicação entre 2002 e 2005, com um total de 5 episódios."
 ---
 
-O "IO's - A Saga de um Processador", foi uma websérie animada criada pelo Guto Garcia, e produzida pela Primo Comunicação entre 2002 e 2005, com o total de 5 episódios.
+O "IO's - A Saga de um Processador" foi uma websérie animada criada pelo Guto Garcia, e produzida pela Primo Comunicação entre 2002 e 2005, com um total de 5 episódios.
 
-A websérie foi um sucesso estrondoso na internet não só no Brasil, mas também em outros países, chegando ao ponto se ser exibido nos festivais como Brasil Flash Festival 2.000 (finalista, entre os 10 melhores), Animamundiweb 2003 (1º lugar) e Sundance Online Film Festival, além nos sites dos bloggers.
+A websérie foi um sucesso estrondoso na internet, não só no Brasil, mas também em outros países, chegando ao ponto de ser exibida em festivais como Brasil Flash Festival 2000 (finalista, entre os 10 melhores), Animamundiweb 2003 (1º lugar) e Sundance Online Film Festival, além de em sites de blogueiros.
 
-**Descrição sobre a série (retirado do site oficial):**
+**Descrição sobre a série (retirada do site oficial):**
 
 > A explosiva difusão dos microcomputadores, desde escritórios até os dormitórios dos cidadãos ao redor do mundo, inclusive no Brasil, atordoou muita gente, alterou costumes e hábitos, criou novas culturas, comunidades, profissões... A grande maioria dessa gente, porém, não tem a mais vaga idéia do que se passa dentro de um destes aparelhos, apesar de estar diariamente reclamando de alguma disfunção ou chutando a CPU... Esta obra, de cunho essencialmente cultural e artístico, é fruto do deslocamento poético advindo da animação de tais equipamentos, protagonistas de tantas novidades em nosso cotidiano.
 > 
 > O projeto “I.O.’s: A saga de um processador” trata da imersão crítica em um hipotético mundo no interior de um computador, no qual se desenrolam analogias sarcásticas entre tal mundo imaginário e o mundo real, confusões interlingüísticas com terminologias próprias e estrangeirismos (tais como mouse, fontes etc.), comumente adotados no cotidiano da área de informática, ironias sutis (ou nem tanto) com problemas técnicos enfrentados com freqüência pelos usuários de microcomputadores pessoais e outros conflitos culturais e situações crônicas e cômicas resultantes da acelerada inserção deste novo paradigma tecnológico tanto no trabalho como nas casas da população mundial. No interior de um computador, micro-cenário por tantos falado, porém por poucos efetivamente conhecido (o que é memória RAM? Placa-mãe? Processador? H.D.?), esta seqüência de histórias transporta o usuário/espectador para um universo imaginário, materializando, com recursos de animação, personagens, objetos, cenários, peças, componentes etc., como alegorias e metáforas dos elementos da “sociedade” constituinte do interior de um microcomputador convencional.
 
 
-**Descrição sobre os personagens (retirado do site oficial):**
+**Descrição sobre os personagens (retirada do site oficial):**
 
 > Processador: Ele é um processador comum, mas com muita personalidade. Esforçado e muito dedicado, podemos considerá-lo o gerente do micro. Quem não conhece um desses?
 > 
@@ -65,11 +65,11 @@ A websérie foi um sucesso estrondoso na internet não só no Brasil, mas també
 
 5. Vírus no Sistema
 
-<small>*Existem 2 versões deste 2 episódio, onde a 1ª versão (iosII.swf), é a versão original lançada no site da Primo Comunicação em 2002. E a 2ª versão (ios2.swf), é a versão de relançamento em 2004, diretamente no site oficial da websérie IO's, onde tem algumas mudanças e diferenças, principalmente como áudio melhorado, música de fundo adicionada e uma nova tela de titulo.</small>
+<small>*Existem 2 versões deste 2º episódio. A 1ª versão (iosII.swf) é a versão original, lançada no site da Primo Comunicação em 2002. A 2ª versão (ios2.swf) é a versão de relançamento, de 2004, publicada diretamente no site oficial da websérie IO's, que traz algumas mudanças, principalmente áudio melhorado, música de fundo adicionada e uma nova tela de título.</small>
 
 
 ------------------------------------------------
-**Ficha Técnica (retirado do site oficial):**
+**Ficha Técnica (retirada do site oficial):**
 
 Processador - Fernando Carvalho (Fek)
 
@@ -91,9 +91,9 @@ Memórias - Guilherme Jotapê Rodrigues, Guto Garcia, Frederico Matias, Marcelo 
 
 Criação e Roteiros: Guto Garcia
 
-Produção: PRIMO comunicação
+Produção: Primo Comunicação
 
-Animação: Guto Garcia e Guilherme Jotape Rodrigues 
+Animação: Guto Garcia e Guilherme Jotapê Rodrigues
 
 Efeitos Sonoros: Guto Garcia
 
@@ -103,7 +103,7 @@ Revisão dos textos e revisão geral: Marcelo Santos e Frederico Matias
 
 Tradução para o inglês: Klauss Brandini Gerhardt, Marcelo Luis e Caio Cunha Milan
 
-Tempo de duração média das aminações: 1'40''
+Tempo de duração média das animações: 1'40''
 
 Equipamentos e software utilizados: Apple G4, Pentium 4, Wacom Tablet, Flash 5, Sound Forge, Premiere
 

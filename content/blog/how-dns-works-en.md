@@ -14,5 +14,5 @@ description: "A fun and colorful explanation of how DNS works, by DNSimple."
 
 > A fun and colorful explanation of how DNS works, by DNSimple.
 
-Oficial web site: https://howdns.works
+Official website: https://howdns.works
 

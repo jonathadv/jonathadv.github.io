@@ -12,15 +12,15 @@ banner: "ubunchu-banner.jpg"
 description: "\"Ubunchu!\" is a Japanese manga series by Hiroshi Seo featuring Ubuntu Linux. Three school students in a system-admin club  are getting into Ubuntu!"
 ---
 
-For those who like to learn having fun, there is a great tip:
+For those who like to learn while having fun, here's a great tip:
 
 >"Ubunchu!" is a Japanese manga series by Hiroshi Seo featuring Ubuntu Linux. Three school students in a system-admin club  are getting into Ubuntu!
 
 
-Offical site: https://seotch.wordpress.com/ubunchu/
+Official site: https://seotch.wordpress.com/ubunchu/
 
 Translations available at: http://divajutta.com/doctormo/ubunchu/c1.html
 
-Currently there are 8 episodes released and 7 with english translation.
+As of 2016, there are 8 episodes released, 7 of which have English translations.
 
 Enjoy!
